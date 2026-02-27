@@ -93,20 +93,22 @@ button {
     border-radius: 10px;
     color: white;
     border: none;
-    padding: 10px 20px;
+    padding: 30px 40px;
     cursor: pointer;
     margin-top: 10px;
     transition: padding 0.3s;
+    font-size: 2em;
 }
 
 button:hover {
     background-color: var(--color2);
-    padding: 10px 40px;
+    padding: 250px 400px;
+    font-size: 10em;
 }
 
 .indice{
-  border: 3px solid var(--color2);
-  background-color: var(--color4);
+  border: 3px solid var(--color3);
+  background-color: yellowgreen;
   color: white;
   border-radius: 5px;
   text-align: center;
