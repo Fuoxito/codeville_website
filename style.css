@@ -102,8 +102,8 @@ button {
 
 button:hover {
     background-color: var(--color2);
-    padding: 250px 400px;
-    font-size: 10em;
+    padding: 10px 40px;
+    animation: clignote 100ms infinite;
 }
 
 .indice{
@@ -119,4 +119,12 @@ footer{
     background-color: var(--color1);
     border-top: 2px solid var(--color3);
     color: white;
+}
+
+@keyframes clignote {
+    from{
+        opacity: 0;
+    }to{
+        opacity: 1;
+    }
 }
